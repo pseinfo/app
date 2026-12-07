@@ -20,7 +20,7 @@
   "dependencies": {
     "@pseinfo/i18n": "github:pseinfo/i18n",
     "astro": "^6.4.8",
-    "i18next": "^27.2.9",
+    "i18next": "^27.2.10",
     "lucide-react": "^1.87.0",
     "react": "^19.2.6",
     "react-i18next": "^18.0.3"
